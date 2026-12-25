@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { Text } from "./Info.styled"
+import { Text } from "./Info.styled";
 
 class Info extends Component{
     render(){
